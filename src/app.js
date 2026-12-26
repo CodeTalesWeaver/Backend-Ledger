@@ -22,9 +22,9 @@ app.use(cookieParser());
  * Rotes required
  */
 
-const authRouter=required("./routes/auth.routes")
-const accountRouter=required("./routes/account.routes")
-const transactionRoutes=required("./routes/transaction.routes")
+const authRouter=require("./routes/auth.routes")
+const accountRouter=require("./routes/account.routes")
+const transactionRoutes=require("./routes/transaction.routes")
 
 
 //jitne bhi /api/auth se end point hit krte hai
