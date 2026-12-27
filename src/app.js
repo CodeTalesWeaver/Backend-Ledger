@@ -26,6 +26,12 @@ const authRouter=require("./routes/auth.routes")
 const accountRouter=require("./routes/account.routes")
 const transactionRoutes=require("./routes/transaction.routes")
 
+/**
+ * -Use Routes (dummy api for test)
+ */
+app.get("/", (req, res)=>{
+    res.send("Ledger Service is up and running")
+})
 
 //jitne bhi /api/auth se end point hit krte hai
 //to sari request redirect hogi authRouter me
